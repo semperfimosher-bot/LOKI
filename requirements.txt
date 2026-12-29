@@ -1,0 +1,7 @@
+uvicorn[standard]
+python-dotenv
+fastapi
+cryptography
+httpx
+google-genai
+cloudflare

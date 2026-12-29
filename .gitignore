@@ -1,0 +1,17 @@
+.env
+.venv
+__pycache__
+providers/__init__.py
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# VS Code
+.vscode/
